@@ -1,4 +1,4 @@
-# Azure Storage Security & Advanced — Notes and Demo Steps
+# Azure Storage Security - Advanced 
 
 **Learning outcome:** Students will choose a redundancy option, recover a blob, publish and cache a static website, replicate a file, restrict access, and verify storage activity.
 
